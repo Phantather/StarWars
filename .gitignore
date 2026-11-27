@@ -4,16 +4,24 @@
 /node_modules
 /.pnp
 .pnp.js
+
+# editors
 /.idea
+/.vscode
 
 # testing
 /coverage
 
 # production
+/dist
 /build
 
 # misc
 .DS_Store
+.eslintcache
+*.local
+
+.env
 .env.local
 .env.development.local
 .env.test.local
